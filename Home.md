@@ -4,4 +4,4 @@ Aquí podrás encontrar todas las secciones para poder implementar tu proyecto d
 
 ## Índice de navegación
 
-[Desarrollo de una página web para etóloga uso de Python, Flask, HTML, CSS y JavaScript](/proyecto.md)
+[Explicación del proyecto](/proyecto.md)
